@@ -11,6 +11,10 @@
     "src/"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OneKeyHQ/react-native-animated-charts.git"
+  },
   "dependencies": {
     "d3-scale": "^4.0.2",
     "d3-shape": "^3.0.1",
